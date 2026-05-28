@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "GATA1 Binding Variant Effect Pipeline"
+abstract: >-
+  An R pipeline that predicts how human genetic variants alter GATA1
+  transcription-factor binding. It combines experimental ChIP-seq binding
+  regions, known SNPs (dbSNP or a user-supplied list), the hg38 reference
+  genome, and JASPAR binding motifs to compute the direction and magnitude
+  of each variant's predicted effect on GATA1 binding (ALT - REF score),
+  producing a ranked list of effective variants for downstream genetic
+  association analysis with erythroid traits.
+type: software
+authors:
+  - family-names: Menzel
+    given-names: Stephan
+    roles:
+      - "Project lead"
+  - family-names: Ojewunmi
+    given-names: Oyesola
+    roles:
+      - "Genetic analysis"
+  - family-names: Adeleke
+    given-names: David
+    roles:
+      - "Pipeline development"
+keywords:
+  - GATA1
+  - transcription factor binding
+  - ChIP-seq
+  - JASPAR
+  - motif analysis
+  - SNP
+  - variant effect prediction
+  - erythroid traits
+  - bioinformatics
+  - R
+license: MIT
+date-released: "2025-03-13"
+version: "0.1.0"
