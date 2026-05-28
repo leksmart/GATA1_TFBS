@@ -3,9 +3,9 @@
 ## Authors
 
 - **Stephan Menzel** — project lead
-- **Oyesola Ojewunmi** — genetic analysis (Part 2)
+- **Oyesola Ojewunmi** — genetic analysis
 - **David Adeleke** — pipeline development
-- 
+  
 Predict how human genetic variants alter **GATA1** transcription-factor binding, by
 combining experimental ChIP-seq binding regions, known SNPs, the reference genome,
 and JASPAR binding motifs. For every variant that falls inside a GATA1 binding
